@@ -1,0 +1,2 @@
+Name,Contact,ID,ID_Type,Address,Company_Name,Company_ID
+John,999999999,1234,AADHAR,Manipal,NA,0

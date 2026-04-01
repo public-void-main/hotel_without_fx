@@ -1,0 +1,25 @@
+----------------------------------------
+              HOTEL BILL
+----------------------------------------
+Booking ID : 1
+Customer   : John
+Room No    : 101
+Check In   : 2026-03-29 14:57:35.261773020
+Check Out  : 2026-03-29 14:57:35.262415350
+Days Stayed: 1
+
+Room Charge:
+    Price per day : 1800.0
+    Days          : 1
+    Room Total    : 1800.0
+
+Amenities:
+
+Amenities Total : 0.0
+
+----------------------------------------
+TOTAL AMOUNT : 1800.0
+----------------------------------------
+
+
+
